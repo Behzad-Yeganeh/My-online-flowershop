@@ -1,0 +1,112 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online FlowerShop</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.css"
+    />
+    <link rel="stylesheet" href="./styles/contact.css" />
+  </head>
+  <body>
+    <main>
+      <!--header and navbar-->
+      <header class="header" id="header">
+        <nav class="nav container">
+          <img class="nav-logo" src="./images/logo.png" alt="logo-pic" />
+          <div class="nav-menu" id="nav-menu">
+            <ul class="nav-list">
+              <li class="nav-item">
+                <a href="home.html" class="nav-link">Home</a>
+              </li>
+              <li class="nav-item">
+                <a href="products.html" class="nav-link">Products</a>
+              </li>
+              <li class="nav-item">
+                <a href="about.html" class="nav-link">Abaout us</a>
+              </li>
+              <li class="nav-item">
+                <a href="contact.html" class="nav-link">Contact us</a>
+              </li>
+            </ul>
+            <!--close btn-->
+
+            <div class="nav-close" id="nav-close">
+              <i class="ri-close-line"></i>
+            </div>
+          </div>
+          <!--search btn-->
+
+          <div class="nav-actions">
+            <i class="ri-search-line"></i>
+            <div class="icon-cart">
+              <i class="ri-shopping-cart-line"></i>
+              <span>0</span>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+              <i class="ri-menu-fold-line"></i>
+            </div>
+          </div>
+        </nav>
+      </header>
+
+      <!-- contact section-->
+
+      <section class="contact">
+        <!-- left-contact -->
+
+        <div class="container">
+          <div class="contactinfo">
+            <div class="box">
+              <div class="icon"><i class="ri-map-pin-line"></i></div>
+              <div class="text">
+                <h3>Address</h3>
+                <p>Londen - ST,154 - NO,17</p>
+              </div>
+            </div>
+            <div class="box">
+              <div class="icon"><i class="ri-customer-service-line"></i></div>
+              <div class="text">
+                <h3>Phone</h3>
+                <p>+44 222-2145-22-11</p>
+              </div>
+            </div>
+            <div class="box">
+              <div class="icon"><i class="ri-mail-send-line"></i></div>
+              <div class="text">
+                <h3>Email</h3>
+                <p>onlinefloweshop@gmail.com</p>
+              </div>
+            </div>
+          </div>
+                  <!-- right-contact -->
+        <div class="contactform">
+          <form>
+            <h2>Message</h2>
+            <div class="inputbox">
+              <input type="text" id="name" required />
+              <span>Full Name</span>
+            </div>
+            <div class="inputbox">
+              <input type="email" id="Email" required />
+              <span>Email</span>
+            </div>
+            <div class="inputbox">
+              <textarea class="message" id="name" required></textarea>
+              <span>Write your message...</span>
+            </div>
+            <div>
+              <input type="submit" value="send" class="submit-send-btn" />
+            </div>
+          </form>
+        </div>
+        </div>
+
+
+      </section>
+    </main>
+    <script src="./JS/home.js"></script>
+
+  </body>
+</html>
