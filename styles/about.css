@@ -183,6 +183,13 @@ header {
   margin-bottom: 20px;
   color: var(--so-light-color);
 }
+
+
+
+
+
+
+
 @media (max-width: 1024px) {
   .about-section {
     padding: 60px 8%;
@@ -205,12 +212,20 @@ header {
   }
 }
 @media (max-width: 768px){
+  .about-section{
+    text-align: center;
+    margin: 0 auto;
+    align-items: center;
+  }
+
     .about-left img{
         max-width: 100%;
         transform: translateY(0);
+        margin-left: 0;
     }
     .about-right{
         max-width: 100%;
+        margin-left: 0;
     }
     .about-right h1{
         font-size: 32px;
