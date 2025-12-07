@@ -279,6 +279,9 @@ header {
 }
 
 @media (width<650px) {
+  .content{
+    left: 1.5rem;
+  }
   .content .title {
     font-size: 0.9rem;
   }
